@@ -6,13 +6,13 @@ import { addDoc, collection, getFirestore } from "firebase/firestore";
 import { ToastContainer, toast } from 'react-toastify';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAGx3koi_9p2y6Rrwqt7Ic8PZSbEXVEd0o",
-  authDomain: "netflix-d77eb.firebaseapp.com",
-  projectId: "netflix-d77eb",
-  storageBucket: "netflix-d77eb.firebasestorage.app",
-  messagingSenderId: "972364698228",
-  appId: "1:972364698228:web:e0ad59195561c71fd43721",
-  measurementId: "G-W5106VZC17"
+  apiKey: "AIzaSyBFzPfshtTxtNE_OvTMlu-EEQaghiJpMMo",
+  authDomain: "netflixclone-dd810.firebaseapp.com",
+  projectId: "netflixclone-dd810",
+  storageBucket: "netflixclone-dd810.firebasestorage.app",
+  messagingSenderId: "346496665312",
+  appId: "1:346496665312:web:3668a1c62c29ee5882b285",
+  measurementId: "G-NB70PZPN9G"
 };
 
 // Initialize Firebase
